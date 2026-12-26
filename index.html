@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JeJo Labs: simple apps for cafés and families</title>
+<meta name="description" content="Brew Master runs your café's rota, stock, allergens and cash closing for £29 a month. Plus a family tree app, free tools and games.">
+<meta name="theme-color" content="#14182b">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top wrap">
+  <a class="logo" href="./"><img src="favicon.svg" width="44" height="44" alt="">JeJo Labs</a>
+  <h1>Simple apps for cafés and families</h1>
+</header>
+
+<main class="wrap">
+
+  <section class="brew" aria-labelledby="brew-name">
+    <div class="brew-text">
+      <div class="brew-head">
+        <img src="img/brew-master.svg" width="56" height="56" alt="">
+        <h2 id="brew-name">Brew Master</h2>
+        <span class="label paid">Paid</span>
+      </div>
+      <p class="brew-line">Your café's rota, stock, allergens and cash closing in one app.</p>
+      <p class="price"><b>£29</b> a month per café</p>
+      <!-- TODO: Brew Master's sign-up page still says 14-day trial. Make it a month there before launch. -->
+      <a class="btn" href="https://brewmaster-app.com/signup">Start free month</a>
+    </div>
+    <div class="shots">
+      <img class="desk" loading="lazy" src="img/brew-master-team-1500.webp" srcset="img/brew-master-team-800.webp 800w, img/brew-master-team-1500.webp 1500w" sizes="52rem" width="1500" height="944" alt="Brew Master's Team page on a computer, showing staff, their hours and this week's shifts">
+      <img class="phone" src="img/brew-master-phone.webp" width="390" height="844" alt="Brew Master on a phone, showing the next shift, pay so far and messages">
+    </div>
+  </section>
+
+  <section class="group" aria-labelledby="family">
+    <h2 id="family">For families</h2>
+    <article class="card uravu">
+      <div class="uravu-text">
+        <div class="card-head">
+          <span class="icon" style="--tint:#ff9a86"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.500"/><circle cx="5" cy="19" r="2.500"/><circle cx="19" cy="19" r="2.500"/><path d="M12 7.500v5M5 16.500v-2a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2"/></svg></span>
+          <span class="label free">Free</span>
+        </div>
+        <div><h3>Uravu</h3><p>A family tree that shows what each relative calls the other, in Tamil and English.</p></div>
+        <a class="btn" href="https://uravu.onrender.com/">Open Uravu</a>
+      </div>
+      <div class="kin">
+        <div>You call your father's elder brother <b>Periyappa</b><b lang="ta">பெரியப்பா</b></div>
+        <div>He calls his brother's son <b>Magan</b><b lang="ta">மகன்</b></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="group" aria-labelledby="tools">
+    <h2 id="tools">Free tools</h2>
+    <div class="cards">
+      <article class="card">
+        <div class="card-head">
+          <span class="icon" style="--tint:#ffd66b"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="9" cy="6.500" rx="6" ry="2.800"/><path d="M3 6.500v5c0 1.500 2.700 2.800 6 2.800M3 11.500v5c0 1.500 2.700 2.800 6 2.800M15 6.500v2"/><circle cx="16" cy="15.500" r="5"/><path d="M16 13.500v4"/></svg></span>
+          <span class="label free">Free</span>
+        </div>
+        <div><h3>Coin calculator</h3><p>Count the till's notes and coins and get the total.</p></div>
+        <a class="btn" href="https://jejo8.github.io/Coin-convertor/">Open calculator</a>
+      </article>
+      <article class="card">
+        <div class="card-head">
+          <span class="icon" style="--tint:#7fd6c2"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="5" width="19" height="14" rx="2.500"/><path d="M6 9h7M6 13h.01M10 13h.01M14 13h.01M18 13h.01M6 16h.01M10 16h.01M14 16h.01M18 16h.01"/></svg></span>
+          <span class="label free">Free</span>
+        </div>
+        <div><h3>HP 12C tutorial</h3><p>Learn the HP 12C financial calculator step by step.</p></div>
+        <a class="btn" href="https://jejo8.github.io/financial_calculator/">Open tutorial</a>
+      </article>
+      <!-- TODO: PIN generator link not found. When it is live: change the label to Free and the span to <a class="btn" href="…">Make a PIN</a> -->
+      <article class="card">
+        <div class="card-head">
+          <span class="icon" style="--tint:#8fb8ff"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10.500" width="16" height="10" rx="2.500"/><path d="M8 10.500V7.500a4 4 0 0 1 8 0v3M8.500 15.500h.01M12 15.500h.01M15.500 15.500h.01"/></svg></span>
+          <span class="label soon">Coming soon</span>
+        </div>
+        <div><h3>PIN generator</h3><p>Make a random PIN that's hard to guess.</p></div>
+        <span class="btn off">Not ready yet</span>
+      </article>
+    </div>
+  </section>
+
+  <section class="group" aria-labelledby="fun">
+    <h2 id="fun">Fun</h2>
+    <div class="cards">
+      <article class="card">
+        <div class="card-head">
+          <span class="icon" style="--tint:#c9a8ff"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.600 5.600l2.100 2.100M16.300 16.300l2.100 2.100M18.400 5.600l-2.100 2.100M7.700 16.300l-2.100 2.100"/></svg></span>
+          <span class="label free">Free</span>
+        </div>
+        <div><h3>Enigma simulator</h3><p>Encode and decode secret messages on a working Enigma M3.</p></div>
+        <a class="btn" href="https://jejo8.github.io/Enigma/">Open Enigma</a>
+      </article>
+      <!-- TODO: Café catcher link not found. When it is live: change the label to Free and the span to <a class="btn" href="…">Play</a> -->
+      <article class="card">
+        <div class="card-head">
+          <span class="icon" style="--tint:#f7a8cb"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h12v4a4.500 4.500 0 0 1-4.500 4.500h-3A4.500 4.500 0 0 1 4 16zM16 13.500h1.500a2.500 2.500 0 0 1 0 5H15.500"/><path d="M10 2.500v5M7.500 5.500 10 8l2.500-2.500"/></svg></span>
+          <span class="label soon">Coming soon</span>
+        </div>
+        <div><h3>Café catcher</h3><p>Catch the café treats before they hit the floor.</p></div>
+        <span class="btn off">Not ready yet</span>
+      </article>
+      <!-- TODO: Space dodger link not found. When it is live: change the label to Free and the span to <a class="btn" href="…">Play</a> -->
+      <article class="card">
+        <div class="card-head">
+          <span class="icon" style="--tint:#74dff0"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.500c3 2.300 4 5.500 4 8.500l2.500 3.500v3L15 16H9l-3.500 1.500v-3L8 11c0-3 1-6.200 4-8.500zM12 19v2.500"/><circle cx="12" cy="9.500" r="1.500"/></svg></span>
+          <span class="label soon">Coming soon</span>
+        </div>
+        <div><h3>Space dodger</h3><p>Steer your ship and dodge everything coming at you.</p></div>
+        <span class="btn off">Not ready yet</span>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot wrap">
+  <section>
+    <h2>About</h2>
+    <p>JeJo Labs makes small, simple apps for cafés and families. Each app stands on its own, with its own login where it needs one.</p>
+  </section>
+  <section>
+    <h2>Contact</h2>
+    <!-- TODO: replace with <a href="mailto:you@…">you@…</a> -->
+    <p><span class="todo">Email to be added</span></p>
+  </section>
+  <section>
+    <h2>Privacy</h2>
+    <a href="privacy.html">Read the privacy policy</a>
+  </section>
+</footer>
+
+</body>
+</html>
